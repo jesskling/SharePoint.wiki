@@ -1,0 +1,1 @@
+This is a wiki to help users with SharePoint issues and general troubleshooting tips.
